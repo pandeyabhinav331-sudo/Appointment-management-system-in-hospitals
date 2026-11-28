@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CareSlot: Hospital Appointment Management System
 
 Frontend project built with HTML5, CSS3, JavaScript (ES6+) and React (via CDN + htm, no build step).
@@ -15,3 +16,7 @@ Frontend project built with HTML5, CSS3, JavaScript (ES6+) and React (via CDN + 
 ## Demo login
 Any valid email + password of 6+ characters. Choose Patient, Doctor or Admin.
 Data is stored in the browser's localStorage (no backend, as per project scope).
+=======
+# Appointment-management-system-in-hospitals
+A web-based Hospital Appointment Management System that allows patients to book, reschedule, and cancel appointments while enabling doctors and administrators to efficiently manage schedules, patient records, and appointment status.
+>>>>>>> 988dd79159218e3bbe1cd331f18ee2a734223cee

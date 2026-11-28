@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="CareSlot: book, reschedule and manage hospital appointments online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230f766e'/%3E%3Cpath d='M42 20h16v22h22v16H58v22H42V58H20V42h22z' fill='white'/%3E%3C/svg%3E">
+<title>CareSlot | Hospital Appointment Management System</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="logo" href="#home"><i>+</i>CareSlot</a>
+ <nav id="nav"><a href="#home" data-p="home">Home</a><a href="#doctors" data-p="doctors">Find a doctor</a><a href="#dashboard" data-p="dashboard">Dashboard</a><a href="#contact" data-p="contact">Contact</a></nav>
+ <div class="tools"><div id="bell-root" style="position:relative"></div><button class="ib" id="theme" aria-label="Toggle theme">◐</button><div id="auth-root"></div><button class="ib" id="menu" aria-label="Menu">☰</button></div>
+</div></header>
+
+<main class="wrap">
+<section class="page" id="p-home">
+ <div class="hero">
+  <div>
+   <h1>See the right doctor without standing in a queue.</h1>
+   <p>Pick a specialist, choose a time that suits you, and get a confirmed slot in under a minute. No registers, no phone calls.</p>
+   <div class="row"><a class="btn" href="#doctors">Book an appointment</a><a class="btn o" href="#login">Log in</a></div>
+  </div>
+  <div class="live" aria-hidden="true">
+   <div class="hd"><div class="av" style="background:hsl(172 60% 32%)">AS</div><div><b>Dr. Ananya Sharma</b><div class="mut" style="font-size:14px">Cardiology · Today</div></div></div>
+   <div class="slots" id="demo-slots"></div>
+  </div>
+ </div>
+ <div class="stats"><div class="stat"><b>8</b><span class="mut">Specialists on the roster</span></div><div class="stat"><b>12</b><span class="mut">Time slots per doctor, daily</span></div><div class="stat"><b>6</b><span class="mut">Departments</span></div><div class="stat"><b>3</b><span class="mut">Views: patient, doctor, admin</span></div></div>
+ <section class="blk"><h2>Departments</h2><div class="grid" id="svc"></div></section>
+ <section class="blk"><h2>How booking works</h2><div class="steps">
+  <div class="card"><h3>Find a doctor</h3><p class="mut">Search by name or filter by department to see ratings, experience, and fees.</p></div>
+  <div class="card"><h3>Choose a slot</h3><p class="mut">Pick a day this week. Slots that are already taken are crossed out, so no double booking.</p></div>
+  <div class="card"><h3>Manage it online</h3><p class="mut">Reschedule or cancel from your dashboard and get a reminder in your notifications.</p></div></div></section>
+ <section class="cta"><div><h2>Ready to skip the waiting room?</h2><p>Create a free patient account and book your first visit today.</p></div><a class="btn" href="#login">Create an account</a></section>
+</section>
+
+<section class="page" id="p-doctors"><h2>Find a doctor</h2><p class="mut">Book a slot with any available specialist.</p><div id="doctors-root"></div></section>
+<section class="page" id="p-login"><div id="login-root"></div></section>
+<section class="page" id="p-dashboard"><div id="dash-root"></div></section>
+
+<section class="page" id="p-contact"><div class="auth card"><h2>Contact and feedback</h2><p class="mut">Questions about a booking or feedback on the service? Send it here.</p>
+ <form id="cform" novalidate><label for="cn">Your name</label><input class="in" id="cn"><label for="ce">Email</label><input class="in" id="ce" type="email"><label for="cm">Message</label><textarea class="in" id="cm" rows="4"></textarea><div class="err" id="cerr" role="alert"></div><button class="btn" style="margin-top:16px;width:100%">Send message</button></form></div></section>
+</main>
+<footer><div class="wrap">CareSlot, a Hospital Appointment Management System. Frontend project built with HTML, CSS, JavaScript and React. Demo data is stored in your browser only.</div></footer>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
